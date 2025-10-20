@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartas de Hechizos - Mago D&D 3.5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="controls">
+            <div class="search-container">
+                <label>🔍 Buscar por nombre:</label>
+                <input type="text" id="searchInput" placeholder="Escribe el nombre del hechizo...">
+                <span class="search-results" id="searchResults"></span>
+            </div>
+            
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label>Filtrar por nivel:</label>
+                    <select id="levelFilter">
+                        <option value="all">Todos los niveles</option>
+                        <option value="0">Nivel 0</option>
+                        <option value="1">Nivel 1</option>
+                        <option value="2">Nivel 2</option>
+                        <option value="3">Nivel 3</option>
+                        <option value="4">Nivel 4</option>
+                        <option value="5">Nivel 5</option>
+                        <option value="6">Nivel 6</option>
+                        <option value="7">Nivel 7</option>
+                        <option value="8">Nivel 8</option>
+                        <option value="9">Nivel 9</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Filtrar por escuela:</label>
+                    <select id="schoolFilter">
+                        <option value="all">Todas las escuelas</option>
+                        <option value="Abjur">Abjuración</option>
+                        <option value="Conj">Conjuración</option>
+                        <option value="Adiv">Adivinación</option>
+                        <option value="Enc">Encantamiento</option>
+                        <option value="Evoc">Evocación</option>
+                        <option value="Ilus">Ilusión</option>
+                        <option value="Nigro">Nigromancia</option>
+                        <option value="Trans">Transmutación</option>
+                        <option value="Univ">Universal</option>
+                    </select>
+                </div>
+                
+                <button class="clear-btn" id="clearFilters">Limpiar filtros</button>
+                <button class="print-btn" onclick="window.print()">Imprimir PDF</button>
+            </div>
+        </div>
+        
+        <div class="card-grid" id="cardGrid"></div>
+    </div>
+
+    <script src="spells.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
